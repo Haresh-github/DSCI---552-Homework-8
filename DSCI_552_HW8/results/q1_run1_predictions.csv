@@ -1,0 +1,2277 @@
+method,split,truth,prediction,score
+Supervised SVM,train,1,1,2.7176519100294096
+Supervised SVM,train,1,1,1.4869146291837536
+Supervised SVM,train,1,1,2.2054862880159374
+Supervised SVM,train,1,1,1.4071466853403518
+Supervised SVM,train,1,1,1.067453466026426
+Supervised SVM,train,1,1,0.42494313427301955
+Supervised SVM,train,1,1,0.489262410205347
+Supervised SVM,train,1,1,0.8973220818989299
+Supervised SVM,train,1,1,1.2481531629060136
+Supervised SVM,train,1,1,0.30902964515500986
+Supervised SVM,train,1,1,1.4150125814977312
+Supervised SVM,train,1,1,0.7155608841503419
+Supervised SVM,train,1,1,1.0910722705502163
+Supervised SVM,train,1,1,0.726631898674094
+Supervised SVM,train,1,1,2.6863453792013767
+Supervised SVM,train,0,0,-0.9167123326542447
+Supervised SVM,train,0,0,-1.8117959972441955
+Supervised SVM,train,1,1,0.9750104752862366
+Supervised SVM,train,1,1,2.8363071339228627
+Supervised SVM,train,1,1,2.6334825120786256
+Supervised SVM,train,1,1,2.1521103918380287
+Supervised SVM,train,1,1,1.405697452543331
+Supervised SVM,train,1,1,1.0114202760465014
+Supervised SVM,train,1,1,1.6895371286910994
+Supervised SVM,train,1,1,0.5065459214658374
+Supervised SVM,train,1,1,2.181015680410495
+Supervised SVM,train,1,1,0.5556297388944892
+Supervised SVM,train,1,1,1.7467659689711441
+Supervised SVM,train,1,1,1.8296107029053374
+Supervised SVM,train,1,1,1.149052108562064
+Supervised SVM,train,1,1,1.1850540421231939
+Supervised SVM,train,1,1,0.22876557965531233
+Supervised SVM,train,0,0,-1.3731465514548113
+Supervised SVM,train,1,1,0.3133606936634886
+Supervised SVM,train,1,1,0.0629891886673336
+Supervised SVM,train,1,1,0.4691756771635739
+Supervised SVM,train,1,1,1.8092954989241634
+Supervised SVM,train,0,0,-1.9780247420853394
+Supervised SVM,train,1,1,0.671033117490457
+Supervised SVM,train,0,0,-1.3427371416901348
+Supervised SVM,train,0,0,-1.0180784242103684
+Supervised SVM,train,0,0,-1.3314419903244952
+Supervised SVM,train,1,1,0.9818444983088529
+Supervised SVM,train,1,1,0.33918048838969583
+Supervised SVM,train,0,0,-1.1358603922393609
+Supervised SVM,train,1,1,0.869791024535596
+Supervised SVM,train,0,0,-1.4790417858582594
+Supervised SVM,train,0,0,-1.8659583156413717
+Supervised SVM,train,0,0,-1.6852096476577223
+Supervised SVM,train,0,0,-1.5347005650465089
+Supervised SVM,train,0,0,-1.74887707696135
+Supervised SVM,train,1,1,0.8562305822641351
+Supervised SVM,train,1,1,0.8908500030317587
+Supervised SVM,train,0,0,-1.147064617595377
+Supervised SVM,train,0,0,-1.2377413987460646
+Supervised SVM,train,0,0,-0.6296329064637517
+Supervised SVM,train,0,0,-1.242185774495185
+Supervised SVM,train,1,1,1.6103370456120059
+Supervised SVM,train,0,0,-1.884034133120767
+Supervised SVM,train,1,1,1.867946798517451
+Supervised SVM,train,1,0,-0.21815463637511062
+Supervised SVM,train,1,1,0.7065925353238096
+Supervised SVM,train,0,0,-0.9491421323718238
+Supervised SVM,train,1,1,1.6342821059718347
+Supervised SVM,train,1,1,2.964247299019378
+Supervised SVM,train,0,0,-0.8611348298625184
+Supervised SVM,train,0,0,-0.7320077861692583
+Supervised SVM,train,0,1,0.12203652826203812
+Supervised SVM,train,1,1,3.9459617128111626
+Supervised SVM,train,1,1,1.6175183473175012
+Supervised SVM,train,0,0,-0.8854734599824587
+Supervised SVM,train,1,1,1.543395536326374
+Supervised SVM,train,1,1,0.0014095994669052897
+Supervised SVM,train,1,1,1.855184017653438
+Supervised SVM,train,0,0,-0.4111879383553889
+Supervised SVM,train,0,0,-0.11442841795293972
+Supervised SVM,train,0,0,-0.5243640522964996
+Supervised SVM,train,1,1,0.09614446562074153
+Supervised SVM,train,0,0,-0.6990899513198119
+Supervised SVM,train,0,0,-0.661805835485363
+Supervised SVM,train,1,1,0.8470645216353115
+Supervised SVM,train,1,1,1.7603378799066738
+Supervised SVM,train,0,0,-1.3255345079711427
+Supervised SVM,train,0,0,-1.662830529494959
+Supervised SVM,train,0,0,-1.1471353247598521
+Supervised SVM,train,1,1,0.22260026560266657
+Supervised SVM,train,0,0,-2.237830730740995
+Supervised SVM,train,0,0,-0.8552358077051826
+Supervised SVM,train,0,0,-1.5475805082431797
+Supervised SVM,train,1,1,0.6454896911399359
+Supervised SVM,train,0,0,-0.43160996794068773
+Supervised SVM,train,1,1,3.857980558510748
+Supervised SVM,train,0,0,-0.740265551901176
+Supervised SVM,train,0,0,-1.4727271049797346
+Supervised SVM,train,0,0,-0.6234505351725851
+Supervised SVM,train,0,0,-1.3898047839597039
+Supervised SVM,train,0,0,-1.3987572806125057
+Supervised SVM,train,0,0,-2.0920966649898696
+Supervised SVM,train,1,1,1.2047229485781004
+Supervised SVM,train,1,1,1.542031149572173
+Supervised SVM,train,1,1,0.757225267709984
+Supervised SVM,train,0,0,-1.1928973843869644
+Supervised SVM,train,1,1,1.3104065073488158
+Supervised SVM,train,1,1,3.19373712134242
+Supervised SVM,train,0,0,-1.0594468083329798
+Supervised SVM,train,1,1,0.2892170297936496
+Supervised SVM,train,0,0,-0.08485173125643594
+Supervised SVM,train,0,0,-1.0544425460149023
+Supervised SVM,train,1,1,0.744848433595258
+Supervised SVM,train,1,1,0.7211999850538776
+Supervised SVM,train,0,0,-0.12958449054133783
+Supervised SVM,train,1,1,1.3027143820563363
+Supervised SVM,train,0,0,-1.2218965097396959
+Supervised SVM,train,1,1,0.7928826675105136
+Supervised SVM,train,1,1,0.5074479088871544
+Supervised SVM,train,0,0,-1.0574899270141471
+Supervised SVM,train,0,0,-1.742129406908839
+Supervised SVM,train,0,0,-1.253935608974078
+Supervised SVM,train,1,1,0.3516017517755332
+Supervised SVM,train,0,0,-0.5184512621175774
+Supervised SVM,train,0,0,-1.1153158878950955
+Supervised SVM,train,0,0,-0.8508026435443918
+Supervised SVM,train,0,0,-1.198909685405541
+Supervised SVM,train,0,0,-0.559143755738641
+Supervised SVM,train,0,0,-1.572414350659408
+Supervised SVM,train,0,0,-0.578211318320134
+Supervised SVM,train,0,0,-0.9199117549801273
+Supervised SVM,train,1,1,1.0526409250004944
+Supervised SVM,train,0,0,-0.27106342381912485
+Supervised SVM,train,0,0,-1.3475268195705377
+Supervised SVM,train,0,0,-1.6657544699327003
+Supervised SVM,train,1,1,1.0218999210512623
+Supervised SVM,train,1,1,2.65804877185444
+Supervised SVM,train,0,0,-0.7678567506844317
+Supervised SVM,train,1,1,2.634964406717364
+Supervised SVM,train,0,0,-0.6164746608855907
+Supervised SVM,train,0,0,-1.0851860499656827
+Supervised SVM,train,1,1,0.1700220456635346
+Supervised SVM,train,0,0,-1.7998785840367642
+Supervised SVM,train,0,0,-1.9808424919535883
+Supervised SVM,train,0,0,-1.056229094990248
+Supervised SVM,train,1,1,0.8303376984927064
+Supervised SVM,train,0,0,-1.4552187449157434
+Supervised SVM,train,0,0,-1.6372581121690208
+Supervised SVM,train,1,1,4.4058065736966805
+Supervised SVM,train,1,1,3.326139336675328
+Supervised SVM,train,1,1,0.026987971563851604
+Supervised SVM,train,0,0,-0.9622625810772919
+Supervised SVM,train,0,0,-1.179061322292637
+Supervised SVM,train,0,0,-1.4529829017787015
+Supervised SVM,train,1,1,0.8660930623654449
+Supervised SVM,train,0,0,-1.151029355879755
+Supervised SVM,train,0,0,-2.3498779901677698
+Supervised SVM,train,1,1,0.5470236676141451
+Supervised SVM,train,1,1,0.38141140241027516
+Supervised SVM,train,0,0,-1.0454241790241843
+Supervised SVM,train,1,1,0.704636628587309
+Supervised SVM,train,1,1,0.10025365906466174
+Supervised SVM,train,1,1,1.4990147924350503
+Supervised SVM,train,0,0,-0.4048372906081755
+Supervised SVM,train,1,1,0.9628316829624745
+Supervised SVM,train,1,1,2.999902329190745
+Supervised SVM,train,0,0,-0.459618155183817
+Supervised SVM,train,1,1,0.34163786523080486
+Supervised SVM,train,0,0,-0.1744599029295012
+Supervised SVM,train,0,0,-0.6644415204108365
+Supervised SVM,train,1,1,1.638205446905228
+Supervised SVM,train,0,0,-1.130028181607397
+Supervised SVM,train,1,1,0.11951669697449513
+Supervised SVM,train,1,1,0.9026359759419286
+Supervised SVM,train,1,1,0.17361036230247442
+Supervised SVM,train,0,0,-0.5855154414168668
+Supervised SVM,train,0,0,-1.5998573339860285
+Supervised SVM,train,1,1,2.0466065840446768
+Supervised SVM,train,1,1,2.692776582138278
+Supervised SVM,train,0,0,-1.0388208573686764
+Supervised SVM,train,0,0,-0.7647872533521266
+Supervised SVM,train,0,0,-1.3915377099917563
+Supervised SVM,train,1,1,0.8840086433133062
+Supervised SVM,train,0,0,-0.7243714679421855
+Supervised SVM,train,0,0,-0.39610684464523727
+Supervised SVM,train,0,0,-0.4495472759696608
+Supervised SVM,train,0,0,-0.5159069034186424
+Supervised SVM,train,1,1,0.5413157179775367
+Supervised SVM,train,1,1,1.4358466106810093
+Supervised SVM,train,0,0,-1.3955110624541767
+Supervised SVM,train,0,0,-0.9589333189650066
+Supervised SVM,train,1,1,1.7963994711287883
+Supervised SVM,train,0,0,-1.553206155208177
+Supervised SVM,train,0,0,-0.6244654173665162
+Supervised SVM,train,1,1,3.765468113941987
+Supervised SVM,train,1,1,1.1598873923187292
+Supervised SVM,train,0,0,-0.1273570130278902
+Supervised SVM,train,1,1,2.05677185164213
+Supervised SVM,train,0,0,-0.839945067269382
+Supervised SVM,train,0,0,-0.6766332351059458
+Supervised SVM,train,1,1,1.3044948594661834
+Supervised SVM,train,0,0,-1.1056563221014535
+Supervised SVM,train,0,0,-0.6817218460652404
+Supervised SVM,train,0,0,-0.7472805315539579
+Supervised SVM,train,0,0,-1.0597518943330932
+Supervised SVM,train,0,0,-1.2001290766418777
+Supervised SVM,train,1,1,0.9093318870699704
+Supervised SVM,train,1,1,1.960011969627913
+Supervised SVM,train,1,1,2.3633263321479463
+Supervised SVM,train,1,1,1.1832355944387616
+Supervised SVM,train,1,1,2.0735371121500794
+Supervised SVM,train,1,1,0.17730711802791052
+Supervised SVM,train,1,0,-0.15359473622665037
+Supervised SVM,train,1,1,1.3269382518946604
+Supervised SVM,train,1,1,3.8184873608415426
+Supervised SVM,train,0,0,-1.1769032405309643
+Supervised SVM,train,0,0,-0.8236730856222408
+Supervised SVM,train,0,0,-1.1084531126599173
+Supervised SVM,train,0,0,-1.4615683188901247
+Supervised SVM,train,0,0,-1.346669737367902
+Supervised SVM,train,0,0,-1.5599492127426084
+Supervised SVM,train,1,1,0.7387299664497086
+Supervised SVM,train,0,0,-0.8548294037287276
+Supervised SVM,train,0,0,-1.7820658602892705
+Supervised SVM,train,1,1,0.35495513055799144
+Supervised SVM,train,1,1,2.178840621207116
+Supervised SVM,train,0,0,-1.1434489415122104
+Supervised SVM,train,1,1,1.9593596664720467
+Supervised SVM,train,1,1,0.6361474757465289
+Supervised SVM,train,0,0,-1.1063214206078478
+Supervised SVM,train,0,0,-1.5862472589731453
+Supervised SVM,train,0,0,-0.7478751993283759
+Supervised SVM,train,0,0,-1.654909633286398
+Supervised SVM,train,0,0,-0.9917974241182638
+Supervised SVM,train,0,0,-1.1567493340496404
+Supervised SVM,train,0,0,-0.3600755894399591
+Supervised SVM,train,0,0,-0.031031212276824705
+Supervised SVM,train,0,0,-0.7777992006643707
+Supervised SVM,train,1,0,-1.0295194148452906
+Supervised SVM,train,0,0,-0.8085245891543054
+Supervised SVM,train,0,0,-1.6690308943795282
+Supervised SVM,train,1,1,2.281617824373246
+Supervised SVM,train,0,0,-1.0596701675986666
+Supervised SVM,train,1,1,2.138148781229383
+Supervised SVM,train,0,0,-1.4367052557402347
+Supervised SVM,train,0,0,-1.1413889072078358
+Supervised SVM,train,0,0,-1.4541559179597876
+Supervised SVM,train,0,0,-2.142277162622455
+Supervised SVM,train,0,0,-1.6204611049917428
+Supervised SVM,train,0,0,-1.4827302729993188
+Supervised SVM,train,0,0,-1.1611307339747012
+Supervised SVM,train,0,0,-0.9024586028977751
+Supervised SVM,train,0,0,-1.1634917194255896
+Supervised SVM,train,0,0,-1.7926097290369232
+Supervised SVM,train,0,0,-2.0453484237157626
+Supervised SVM,train,0,0,-1.8956315402435135
+Supervised SVM,train,1,1,1.129848701599657
+Supervised SVM,train,0,0,-1.0572025996118506
+Supervised SVM,train,0,0,-1.6998757735670902
+Supervised SVM,train,0,0,-1.1535725948007565
+Supervised SVM,train,1,1,1.0157538913417887
+Supervised SVM,train,0,0,-0.7494553337804445
+Supervised SVM,train,0,0,-1.2173007313114805
+Supervised SVM,train,0,0,-1.165408901410746
+Supervised SVM,train,0,0,-1.6307149511809855
+Supervised SVM,train,1,1,0.9819251849615022
+Supervised SVM,train,1,1,0.2567795232814468
+Supervised SVM,train,1,1,0.6040431185773861
+Supervised SVM,train,0,0,-0.7108758426661596
+Supervised SVM,train,0,0,-1.370827931438042
+Supervised SVM,train,0,0,-1.618487476305385
+Supervised SVM,train,0,0,-1.1999990278417767
+Supervised SVM,train,1,1,1.5281280381250233
+Supervised SVM,train,0,0,-1.424581988960804
+Supervised SVM,train,1,1,2.0398221304895685
+Supervised SVM,train,0,0,-1.2392509691806124
+Supervised SVM,train,1,1,3.4255257642410757
+Supervised SVM,train,0,0,-0.18350990747092427
+Supervised SVM,train,0,0,-1.3879034078497128
+Supervised SVM,train,0,0,-1.0584172564010519
+Supervised SVM,train,1,1,2.1179280129577327
+Supervised SVM,train,0,0,-1.1045363083518418
+Supervised SVM,train,0,0,-1.6676062920869155
+Supervised SVM,train,0,0,-1.0840874898908974
+Supervised SVM,train,0,0,-0.37666916270241324
+Supervised SVM,train,0,0,-1.2154040088045925
+Supervised SVM,train,0,0,-1.4016709201709976
+Supervised SVM,train,0,0,-1.491398375918297
+Supervised SVM,train,1,1,1.1524842928405679
+Supervised SVM,train,1,1,4.311320405353996
+Supervised SVM,train,1,1,0.846719507195608
+Supervised SVM,train,0,0,-1.8117611410349068
+Supervised SVM,train,0,0,-0.9843924771877262
+Supervised SVM,train,0,0,-0.37649862942965207
+Supervised SVM,train,0,0,-0.9414382383609828
+Supervised SVM,train,0,0,-1.863486781250618
+Supervised SVM,train,0,0,-1.6297094439637723
+Supervised SVM,train,0,0,-0.8819263872210112
+Supervised SVM,train,0,0,-0.08899901805847293
+Supervised SVM,train,0,0,-1.061647747005344
+Supervised SVM,train,1,1,1.4974454397641763
+Supervised SVM,train,1,1,2.3710126066382617
+Supervised SVM,train,0,0,-0.7837154660230574
+Supervised SVM,train,1,1,2.8444092457205183
+Supervised SVM,train,1,1,2.8729719011744757
+Supervised SVM,train,1,1,1.4766186091352027
+Supervised SVM,train,0,0,-0.9854853893325498
+Supervised SVM,train,1,1,1.8880158716270368
+Supervised SVM,train,0,0,-1.0277883187924715
+Supervised SVM,train,0,0,-0.2790351485266375
+Supervised SVM,train,0,0,-0.9516120678088591
+Supervised SVM,train,0,0,-0.7024594346689546
+Supervised SVM,train,0,0,-0.8364097301665904
+Supervised SVM,train,1,1,0.78134429035195
+Supervised SVM,train,0,0,-1.3966657942388496
+Supervised SVM,train,0,0,-0.7572085974262559
+Supervised SVM,train,0,0,-1.0959633402717335
+Supervised SVM,train,1,1,0.04212979089911728
+Supervised SVM,train,0,0,-1.2388839808222207
+Supervised SVM,train,0,0,-1.294793781678747
+Supervised SVM,train,0,0,-1.432369797906065
+Supervised SVM,train,0,0,-1.6088186724833666
+Supervised SVM,train,0,0,-1.8734787395851056
+Supervised SVM,train,1,1,1.6026065380615908
+Supervised SVM,train,1,1,2.9193604189125666
+Supervised SVM,train,0,0,-0.8329029479569244
+Supervised SVM,train,0,0,-0.8313143971358848
+Supervised SVM,train,0,0,-0.18265063238722423
+Supervised SVM,train,0,0,-1.1090781968518186
+Supervised SVM,train,0,0,-1.537214173941653
+Supervised SVM,train,0,0,-1.1296285779263893
+Supervised SVM,train,1,1,1.628445956095776
+Supervised SVM,train,0,0,-1.055221616001903
+Supervised SVM,train,0,0,-0.9634673991890056
+Supervised SVM,train,0,0,-1.5445916675085125
+Supervised SVM,train,0,0,-0.996092790033974
+Supervised SVM,train,1,1,1.2268510076920278
+Supervised SVM,train,0,0,-0.5672444701229232
+Supervised SVM,train,0,0,-0.5425784514705067
+Supervised SVM,train,0,0,-1.0204386219797794
+Supervised SVM,train,1,0,-0.0038115947821717316
+Supervised SVM,train,0,0,-0.8434074972396577
+Supervised SVM,train,0,0,-1.1962992164611348
+Supervised SVM,train,0,0,-1.1944307015477746
+Supervised SVM,train,0,0,-1.1880950346448742
+Supervised SVM,train,0,0,-0.2910266218557544
+Supervised SVM,train,0,0,-1.2821702316198547
+Supervised SVM,train,0,0,-1.1413585708061296
+Supervised SVM,train,0,0,-0.8561456823075719
+Supervised SVM,train,0,0,-1.4167587885732706
+Supervised SVM,train,1,1,0.8152658502609448
+Supervised SVM,train,0,0,-1.0862993391795768
+Supervised SVM,train,1,1,1.7592397342085908
+Supervised SVM,train,1,1,1.5969490158494548
+Supervised SVM,train,0,0,-0.7448032921827582
+Supervised SVM,train,1,1,0.6081168832584551
+Supervised SVM,train,0,0,-0.8721451425160692
+Supervised SVM,train,0,0,-0.7672157543442348
+Supervised SVM,train,0,0,-0.7292720417381253
+Supervised SVM,train,0,0,-1.1063674879129166
+Supervised SVM,train,0,0,-0.6097398507473117
+Supervised SVM,train,1,1,1.093716021287918
+Supervised SVM,train,0,0,-1.432730760393354
+Supervised SVM,train,0,0,-1.8208922631285174
+Supervised SVM,train,0,0,-0.5421712776554392
+Supervised SVM,train,1,1,1.6561974052573265
+Supervised SVM,train,0,0,-0.5581784734697783
+Supervised SVM,train,1,1,1.2015728641230532
+Supervised SVM,train,0,0,-0.7171418190513997
+Supervised SVM,train,0,0,-0.5081174858840922
+Supervised SVM,train,0,0,-0.8475954225809649
+Supervised SVM,train,0,0,-0.20986392947150673
+Supervised SVM,train,0,0,-0.6794660304220219
+Supervised SVM,train,0,0,-0.8155294783641978
+Supervised SVM,train,0,0,-1.2766065281002994
+Supervised SVM,train,1,1,1.6471199700543608
+Supervised SVM,train,1,1,5.2096440686949865
+Supervised SVM,train,0,0,-0.7609446823276306
+Supervised SVM,train,0,0,-0.4148392938842268
+Supervised SVM,train,0,0,-0.49809664837949374
+Supervised SVM,train,0,0,-1.5380239352459162
+Supervised SVM,train,1,1,1.447761648190391
+Supervised SVM,train,0,0,-0.26644329290162583
+Supervised SVM,train,0,0,-1.2962850388796603
+Supervised SVM,train,0,0,-0.8019281686246432
+Supervised SVM,train,0,0,-0.5679498088102823
+Supervised SVM,train,0,0,-1.1405603989506876
+Supervised SVM,train,0,0,-0.9259421297915535
+Supervised SVM,train,0,0,-0.24724114557826307
+Supervised SVM,train,0,0,-1.149408953523036
+Supervised SVM,train,1,1,0.5196202096936062
+Supervised SVM,train,0,0,-1.113705051046249
+Supervised SVM,train,0,0,-0.6334599300348629
+Supervised SVM,train,0,0,-0.5072885057559229
+Supervised SVM,train,0,0,-0.26417806657598464
+Supervised SVM,train,0,0,-0.5961219273326843
+Supervised SVM,train,0,0,-0.6147303185135693
+Supervised SVM,train,0,0,-0.8361854921483934
+Supervised SVM,train,0,0,-0.33100424483919677
+Supervised SVM,train,1,1,1.0750851569344149
+Supervised SVM,train,0,0,-1.7688773869894634
+Supervised SVM,train,0,0,-0.9942604816049587
+Supervised SVM,train,0,0,-0.34296290056471135
+Supervised SVM,train,0,0,-0.7879521370926564
+Supervised SVM,train,1,1,1.28227147205001
+Supervised SVM,train,1,1,2.016812228257328
+Supervised SVM,train,0,0,-0.4113651318504091
+Supervised SVM,train,1,1,0.6229732768694388
+Supervised SVM,train,0,0,-0.8340930179379673
+Supervised SVM,train,1,1,2.9586573570612065
+Supervised SVM,train,0,0,-1.0766219711538134
+Supervised SVM,train,0,0,-1.0235986215309716
+Supervised SVM,train,0,0,-1.0211740688178952
+Supervised SVM,train,1,1,1.1571719453398264
+Supervised SVM,train,0,0,-1.3285566392182249
+Supervised SVM,train,0,0,-1.02411296654999
+Supervised SVM,train,1,1,0.7865765900125583
+Supervised SVM,train,0,0,-0.5866538909505775
+Supervised SVM,train,0,0,-1.0107098799669867
+Supervised SVM,train,1,1,1.2517304049612394
+Supervised SVM,train,1,1,1.4090307527516344
+Supervised SVM,train,0,0,-0.3533490803886509
+Supervised SVM,train,0,0,-0.757377958371969
+Supervised SVM,train,0,0,-1.2670288637771638
+Supervised SVM,train,1,1,3.3425368330222485
+Supervised SVM,train,0,0,-1.3634965091613485
+Supervised SVM,train,0,0,-1.6071022777981743
+Supervised SVM,train,0,0,-0.7056405440645505
+Supervised SVM,train,0,0,-1.185532745929321
+Supervised SVM,train,0,0,-0.5827348001137607
+Supervised SVM,train,0,0,-0.7120370324220321
+Supervised SVM,train,0,0,-0.818101000793435
+Supervised SVM,train,1,1,1.5170485428039528
+Supervised SVM,train,0,0,-1.0704969888407296
+Supervised SVM,train,1,1,2.077851463848057
+Supervised SVM,train,0,0,-0.22190375365117615
+Supervised SVM,train,0,0,-1.7723553669184373
+Supervised SVM,train,0,0,-0.0037695288319049003
+Supervised SVM,train,0,0,-0.2012189269921759
+Supervised SVM,train,0,0,-0.48019496081990076
+Supervised SVM,train,0,0,-0.8706431136615068
+Supervised SVM,train,0,0,-0.6094012446027023
+Supervised SVM,train,0,0,-1.7477782194586808
+Supervised SVM,train,0,0,-1.3630084062773686
+Supervised SVM,train,0,0,-1.5907428245029274
+Supervised SVM,train,0,0,-1.036198915781004
+Supervised SVM,train,0,0,-1.837842668475866
+Supervised SVM,train,0,0,-1.132123538420703
+Supervised SVM,train,0,0,-0.7156384525342796
+Supervised SVM,train,0,0,-0.6791707103676747
+Supervised SVM,train,0,0,-0.9229491145645891
+Supervised SVM,train,0,0,-1.8021010186812478
+Supervised SVM,train,0,0,-0.5474576820221487
+Supervised SVM,train,0,0,-0.5589109055333558
+Supervised SVM,train,0,0,-0.2442471363908761
+Supervised SVM,train,0,0,-1.473335774347998
+Supervised SVM,train,1,1,2.430464475651586
+Supervised SVM,train,1,1,1.8848074260713832
+Supervised SVM,train,1,1,0.5220276027882665
+Supervised SVM,train,1,1,3.3352921046115553
+Supervised SVM,test,1,1,1.443860319363477
+Supervised SVM,test,1,1,1.0515266959838765
+Supervised SVM,test,1,0,-0.07623096402708357
+Supervised SVM,test,1,1,1.7745635491107201
+Supervised SVM,test,0,0,-0.46647085096489305
+Supervised SVM,test,1,0,-0.9497766723008462
+Supervised SVM,test,1,0,-0.37728735608737574
+Supervised SVM,test,1,1,2.454338630485338
+Supervised SVM,test,1,1,0.28614893646150763
+Supervised SVM,test,0,0,-1.024540934423277
+Supervised SVM,test,0,0,-0.2589919928261202
+Supervised SVM,test,1,1,2.3502127856895454
+Supervised SVM,test,1,1,0.8864174261896131
+Supervised SVM,test,0,0,-0.969458990750227
+Supervised SVM,test,1,1,0.2599901246500985
+Supervised SVM,test,0,0,-1.0582976936595625
+Supervised SVM,test,0,0,-0.9523594026210863
+Supervised SVM,test,0,0,-0.2400718072620005
+Supervised SVM,test,0,0,-0.8898131123561595
+Supervised SVM,test,0,0,-0.5176064220637959
+Supervised SVM,test,0,0,-1.0514184770503692
+Supervised SVM,test,1,1,0.7467191740939746
+Supervised SVM,test,1,1,1.7863027968669998
+Supervised SVM,test,1,0,-0.3979590091775983
+Supervised SVM,test,0,0,-1.0676506562942478
+Supervised SVM,test,0,0,-1.3109912830921353
+Supervised SVM,test,0,0,-2.2028540014133293
+Supervised SVM,test,0,0,-0.6960632346687357
+Supervised SVM,test,0,0,-0.2510913045115558
+Supervised SVM,test,0,0,-0.7059663536515696
+Supervised SVM,test,0,0,-0.8390352187160094
+Supervised SVM,test,0,0,-1.884649018400616
+Supervised SVM,test,1,1,0.6408369610426625
+Supervised SVM,test,1,1,1.798285798289712
+Supervised SVM,test,1,1,0.7299856379313352
+Supervised SVM,test,0,0,-2.3556496492491106
+Supervised SVM,test,1,1,0.9136636411308928
+Supervised SVM,test,0,0,-1.5801606371785608
+Supervised SVM,test,0,0,-1.591579597856101
+Supervised SVM,test,1,1,0.796601419771029
+Supervised SVM,test,1,1,0.911084792802897
+Supervised SVM,test,1,1,2.0369813895005136
+Supervised SVM,test,1,0,-0.054664290197042775
+Supervised SVM,test,0,0,-1.4824485358140267
+Supervised SVM,test,1,1,2.7546712207231274
+Supervised SVM,test,0,0,-1.6391471180711497
+Supervised SVM,test,0,0,-1.5176561974911977
+Supervised SVM,test,0,0,-0.877933945288096
+Supervised SVM,test,0,0,-0.9417059576520682
+Supervised SVM,test,1,1,2.366418886037839
+Supervised SVM,test,1,1,2.285296230497777
+Supervised SVM,test,1,0,-0.050822954682008536
+Supervised SVM,test,1,1,1.814064726360519
+Supervised SVM,test,1,1,2.1226125862330076
+Supervised SVM,test,1,1,0.8869733749306773
+Supervised SVM,test,0,0,-1.0082595120460272
+Supervised SVM,test,1,1,2.5649929994400353
+Supervised SVM,test,0,0,-0.9826102168894489
+Supervised SVM,test,0,0,-0.7094331161203872
+Supervised SVM,test,0,0,-0.8844779290065304
+Supervised SVM,test,0,0,-1.3759506831368855
+Supervised SVM,test,0,0,-1.2435237787834799
+Supervised SVM,test,0,0,-2.083512623686375
+Supervised SVM,test,0,0,-1.4448304383679713
+Supervised SVM,test,0,0,-1.6901042884958055
+Supervised SVM,test,1,1,3.183474270665635
+Supervised SVM,test,0,0,-1.063543625078544
+Supervised SVM,test,0,0,-1.2942922971633735
+Supervised SVM,test,0,0,-0.9186285365312006
+Supervised SVM,test,1,1,1.4088553384728613
+Supervised SVM,test,0,0,-0.5697530146271661
+Supervised SVM,test,0,0,-1.0321185981620535
+Supervised SVM,test,1,1,1.287574246628071
+Supervised SVM,test,0,0,-1.1696819738077289
+Supervised SVM,test,0,0,-1.0436595494735608
+Supervised SVM,test,0,0,-0.30933151042818285
+Supervised SVM,test,0,0,-1.8268554149571163
+Supervised SVM,test,0,1,0.026383682802370523
+Supervised SVM,test,1,1,1.941822405864449
+Supervised SVM,test,0,0,-1.037823532470075
+Supervised SVM,test,0,0,-0.9265433696840751
+Supervised SVM,test,0,0,-0.34464249649557344
+Supervised SVM,test,0,0,-1.618823489843404
+Supervised SVM,test,0,0,-1.760842525224544
+Supervised SVM,test,1,1,0.5045134865299526
+Supervised SVM,test,0,0,-0.4541085640451362
+Supervised SVM,test,1,1,2.3913431075162976
+Supervised SVM,test,0,0,-1.0820534108171054
+Supervised SVM,test,0,0,-0.5307463520349924
+Supervised SVM,test,0,0,-1.0566672048774093
+Supervised SVM,test,0,0,-0.7386482636165664
+Supervised SVM,test,0,0,-1.4400666599190568
+Supervised SVM,test,0,0,-1.224228117479869
+Supervised SVM,test,0,0,-0.7710195618121967
+Supervised SVM,test,1,1,2.1414885634483847
+Supervised SVM,test,1,1,0.02260053083768393
+Supervised SVM,test,0,0,-0.7488552170449709
+Supervised SVM,test,0,0,-0.3040305694705584
+Supervised SVM,test,0,0,-0.8525186242593416
+Supervised SVM,test,0,0,-0.3286277904442708
+Supervised SVM,test,1,0,-0.05028594786196812
+Supervised SVM,test,0,0,-1.5792026940684354
+Supervised SVM,test,0,0,-0.3291552106025085
+Supervised SVM,test,0,0,-0.17251382992170824
+Supervised SVM,test,0,0,-0.9909719611066058
+Supervised SVM,test,1,1,0.12338406293905746
+Supervised SVM,test,0,0,-1.426486109618724
+Supervised SVM,test,0,0,-1.3540287725198152
+Supervised SVM,test,0,0,-1.8283220983302033
+Supervised SVM,test,0,0,-1.5776659364935246
+Supervised SVM,test,1,1,1.5629573435160757
+Supervised SVM,test,1,1,2.5920601397075744
+Supervised SVM,test,0,0,-1.8962779706335708
+Self-training SVM,train,1,1,5.043663058730174
+Self-training SVM,train,1,1,2.4539943522599947
+Self-training SVM,train,1,1,3.690045937442575
+Self-training SVM,train,1,1,2.4829129616915977
+Self-training SVM,train,1,1,2.0215461724737733
+Self-training SVM,train,1,1,0.4898712080818104
+Self-training SVM,train,1,1,0.9322069968133103
+Self-training SVM,train,1,1,1.2516985419045885
+Self-training SVM,train,1,1,1.957577230919545
+Self-training SVM,train,1,1,0.4075992910589641
+Self-training SVM,train,1,1,2.9285173098234405
+Self-training SVM,train,1,1,1.0522752492486054
+Self-training SVM,train,1,1,1.9248887738404081
+Self-training SVM,train,1,1,1.0295978392773373
+Self-training SVM,train,1,1,4.807522197250351
+Self-training SVM,train,0,0,-1.5683836486943235
+Self-training SVM,train,0,0,-2.6127675462861597
+Self-training SVM,train,1,1,1.5772305731060847
+Self-training SVM,train,1,1,4.7502358812023635
+Self-training SVM,train,1,1,4.691439012975784
+Self-training SVM,train,1,1,3.718630761225391
+Self-training SVM,train,1,1,1.6305768314554197
+Self-training SVM,train,1,1,2.11116546141818
+Self-training SVM,train,1,1,2.63176209032367
+Self-training SVM,train,1,1,0.7576157362339025
+Self-training SVM,train,1,1,3.908040145666745
+Self-training SVM,train,1,1,1.2718787601845734
+Self-training SVM,train,1,1,2.865288298919989
+Self-training SVM,train,1,1,3.5470137374572435
+Self-training SVM,train,1,1,1.583354011491556
+Self-training SVM,train,1,1,2.2036458135546604
+Self-training SVM,train,1,1,0.4406456342929287
+Self-training SVM,train,0,0,-2.2785767928681526
+Self-training SVM,train,1,1,0.34735250804349166
+Self-training SVM,train,1,0,-0.250476602296802
+Self-training SVM,train,1,1,0.628445489695306
+Self-training SVM,train,1,1,3.1629222089282614
+Self-training SVM,train,0,0,-2.719690113198183
+Self-training SVM,train,1,1,0.7456549135908608
+Self-training SVM,train,0,0,-1.614158018028291
+Self-training SVM,train,0,0,-1.807869979056318
+Self-training SVM,train,0,0,-1.8830874627934224
+Self-training SVM,train,1,1,1.8901109384580213
+Self-training SVM,train,1,1,0.3981469455862297
+Self-training SVM,train,0,0,-1.4690931595628005
+Self-training SVM,train,1,1,1.2021745071878172
+Self-training SVM,train,0,0,-1.8582426890304675
+Self-training SVM,train,0,0,-2.678357253122373
+Self-training SVM,train,0,0,-1.9135805160452004
+Self-training SVM,train,0,0,-1.7778719101314528
+Self-training SVM,train,0,0,-2.1211637735514612
+Self-training SVM,train,1,1,1.2298268621902084
+Self-training SVM,train,1,1,1.006588878078239
+Self-training SVM,train,0,0,-1.6961919512151287
+Self-training SVM,train,0,0,-1.7585665744062524
+Self-training SVM,train,0,1,0.4775761327896282
+Self-training SVM,train,0,0,-1.9563873802538978
+Self-training SVM,train,1,1,2.948790803682753
+Self-training SVM,train,0,0,-2.081869390301261
+Self-training SVM,train,1,1,3.3174620406098354
+Self-training SVM,train,1,0,-0.6330246063435148
+Self-training SVM,train,1,1,1.505039665653116
+Self-training SVM,train,0,0,-1.6375434134657556
+Self-training SVM,train,1,1,3.2778113080219153
+Self-training SVM,train,1,1,5.423340036448565
+Self-training SVM,train,0,0,-1.3451960178233378
+Self-training SVM,train,0,0,-1.1048809009978164
+Self-training SVM,train,0,0,-0.24063309056524124
+Self-training SVM,train,1,1,6.371911703464187
+Self-training SVM,train,1,1,2.05443646420828
+Self-training SVM,train,0,0,-1.4422366252711725
+Self-training SVM,train,1,1,2.548596922113342
+Self-training SVM,train,1,1,0.21307298896014598
+Self-training SVM,train,1,1,3.0522635881095503
+Self-training SVM,train,0,0,-0.6606470221439206
+Self-training SVM,train,0,0,-0.12231603862208282
+Self-training SVM,train,0,0,-0.6448591304100104
+Self-training SVM,train,1,1,0.043834936548184336
+Self-training SVM,train,0,0,-1.1694096762346318
+Self-training SVM,train,0,0,-1.1274708857104387
+Self-training SVM,train,1,1,1.3768355495594822
+Self-training SVM,train,1,1,3.2002607992882783
+Self-training SVM,train,0,0,-1.902480124818505
+Self-training SVM,train,0,0,-2.28269732628708
+Self-training SVM,train,0,0,-1.9268428201788939
+Self-training SVM,train,1,1,0.5048083293595906
+Self-training SVM,train,0,0,-3.0931607199525906
+Self-training SVM,train,0,0,-1.5537590883802188
+Self-training SVM,train,0,0,-1.9067677448391611
+Self-training SVM,train,1,1,0.8613329818463883
+Self-training SVM,train,0,0,-0.789020601846128
+Self-training SVM,train,1,1,7.137145140466954
+Self-training SVM,train,0,0,-1.0275618240230695
+Self-training SVM,train,0,0,-1.8317563034759432
+Self-training SVM,train,0,0,-0.9500062562705625
+Self-training SVM,train,0,0,-1.7375401102875836
+Self-training SVM,train,0,0,-1.9376693090524377
+Self-training SVM,train,0,0,-2.624369827204335
+Self-training SVM,train,1,1,1.550245649736217
+Self-training SVM,train,1,1,2.682205092192238
+Self-training SVM,train,1,1,1.4093337618139459
+Self-training SVM,train,0,0,-2.097747279124581
+Self-training SVM,train,1,1,2.22975981987652
+Self-training SVM,train,1,1,6.332067701362
+Self-training SVM,train,0,0,-1.7163565797584919
+Self-training SVM,train,1,1,0.30484967384295814
+Self-training SVM,train,0,0,-0.3557871213967752
+Self-training SVM,train,0,0,-1.7830532096676714
+Self-training SVM,train,1,1,1.1283438553172267
+Self-training SVM,train,1,1,1.1271428485069483
+Self-training SVM,train,0,0,-0.6120406204369719
+Self-training SVM,train,1,1,2.2728886506469568
+Self-training SVM,train,0,0,-2.0785460682012173
+Self-training SVM,train,1,1,2.325131722415888
+Self-training SVM,train,1,1,1.1143791410896755
+Self-training SVM,train,0,0,-1.7342511725588055
+Self-training SVM,train,0,0,-2.5400339169232216
+Self-training SVM,train,0,0,-1.739003502351108
+Self-training SVM,train,1,1,0.6540927475671044
+Self-training SVM,train,0,0,-0.543152226014439
+Self-training SVM,train,0,0,-1.6355159870215379
+Self-training SVM,train,0,0,-0.9461071088436792
+Self-training SVM,train,0,0,-1.2261304851731827
+Self-training SVM,train,0,1,0.9655233586195994
+Self-training SVM,train,0,0,-2.380595134221691
+Self-training SVM,train,0,0,-0.748715311383315
+Self-training SVM,train,0,0,-1.4512979219700823
+Self-training SVM,train,1,1,2.0392735363450676
+Self-training SVM,train,0,0,-0.2227252171002587
+Self-training SVM,train,0,0,-2.3057474079743567
+Self-training SVM,train,0,0,-2.478765327355892
+Self-training SVM,train,1,1,2.137613146533414
+Self-training SVM,train,1,1,4.623471288678209
+Self-training SVM,train,0,0,-1.1197234981630906
+Self-training SVM,train,1,1,4.573525452377979
+Self-training SVM,train,0,0,-1.2832542504230673
+Self-training SVM,train,0,0,-1.8773674662400663
+Self-training SVM,train,1,1,0.3057390772013516
+Self-training SVM,train,0,0,-2.79166821869035
+Self-training SVM,train,0,0,-2.6684493738618853
+Self-training SVM,train,0,0,-1.0473933170170147
+Self-training SVM,train,1,1,1.052708267647351
+Self-training SVM,train,0,0,-2.1849726185253195
+Self-training SVM,train,0,0,-2.5455541718306707
+Self-training SVM,train,1,1,7.1044041020033095
+Self-training SVM,train,1,1,5.314406168014837
+Self-training SVM,train,1,1,0.01974248999243373
+Self-training SVM,train,0,0,-1.5359897142150636
+Self-training SVM,train,0,0,-1.9086589562004768
+Self-training SVM,train,0,0,-2.116170026411336
+Self-training SVM,train,1,1,1.5638192516406795
+Self-training SVM,train,0,0,-0.9668871384952837
+Self-training SVM,train,0,0,-3.007079564465556
+Self-training SVM,train,1,1,1.0011495497740204
+Self-training SVM,train,1,1,0.4891537944618365
+Self-training SVM,train,0,0,-1.6582805863177004
+Self-training SVM,train,1,1,1.2527156359283185
+Self-training SVM,train,1,1,0.7420064851919643
+Self-training SVM,train,1,1,2.351678301519444
+Self-training SVM,train,0,0,-0.803423438234967
+Self-training SVM,train,1,1,1.206870817552133
+Self-training SVM,train,1,1,4.988616642626338
+Self-training SVM,train,0,0,-0.5424794711598199
+Self-training SVM,train,1,1,0.8429778783682552
+Self-training SVM,train,0,0,-0.30407719365482144
+Self-training SVM,train,0,0,-1.1941774460714247
+Self-training SVM,train,1,1,3.137556449035653
+Self-training SVM,train,0,0,-1.6895507212611152
+Self-training SVM,train,1,1,0.6826603778082607
+Self-training SVM,train,1,1,1.356583573303732
+Self-training SVM,train,1,0,-0.020761655319787204
+Self-training SVM,train,0,0,-0.8398468413673834
+Self-training SVM,train,0,0,-1.9547438461457969
+Self-training SVM,train,1,1,3.903837735655543
+Self-training SVM,train,1,1,5.0721916709159025
+Self-training SVM,train,0,0,-1.795314818273949
+Self-training SVM,train,0,0,-1.2568615343936536
+Self-training SVM,train,0,0,-2.0215009697253876
+Self-training SVM,train,1,1,1.091575360847748
+Self-training SVM,train,0,0,-1.189348173759487
+Self-training SVM,train,0,0,-0.4671657971139471
+Self-training SVM,train,0,0,-0.8023670896960523
+Self-training SVM,train,0,0,-0.5736423163022283
+Self-training SVM,train,1,1,0.9100888355120655
+Self-training SVM,train,1,1,1.7766150638676201
+Self-training SVM,train,0,0,-1.8560822659631604
+Self-training SVM,train,0,0,-1.0659173689734425
+Self-training SVM,train,1,1,3.054596834649428
+Self-training SVM,train,0,0,-2.243234217522108
+Self-training SVM,train,0,0,-1.174555145622844
+Self-training SVM,train,1,1,7.1032410025141415
+Self-training SVM,train,1,1,2.232670097722029
+Self-training SVM,train,0,0,-0.19385425705605985
+Self-training SVM,train,1,1,3.416216588911524
+Self-training SVM,train,0,0,-1.3272751050960274
+Self-training SVM,train,0,0,-0.6133683732012571
+Self-training SVM,train,1,1,2.1980078513578527
+Self-training SVM,train,0,0,-1.8004264363334141
+Self-training SVM,train,0,0,-0.8258015261142716
+Self-training SVM,train,0,0,-1.010198824565963
+Self-training SVM,train,0,0,-1.7148283685847805
+Self-training SVM,train,0,0,-1.5476233632159864
+Self-training SVM,train,1,1,0.950678699959461
+Self-training SVM,train,1,1,3.2945002633500344
+Self-training SVM,train,1,1,4.226520075146354
+Self-training SVM,train,1,1,1.8284260749254033
+Self-training SVM,train,1,1,4.361787132728725
+Self-training SVM,train,1,1,0.2910527003823214
+Self-training SVM,train,1,0,-0.589991057631771
+Self-training SVM,train,1,1,2.005267024249823
+Self-training SVM,train,1,1,7.730523216892591
+Self-training SVM,train,0,0,-1.2537005027753174
+Self-training SVM,train,0,0,-1.1632118688556474
+Self-training SVM,train,0,0,-1.3085274406217249
+Self-training SVM,train,0,0,-2.3240450988155716
+Self-training SVM,train,0,0,-2.1870590644958394
+Self-training SVM,train,0,0,-2.247118742396104
+Self-training SVM,train,1,1,1.009830079573285
+Self-training SVM,train,0,0,-1.0983204404583047
+Self-training SVM,train,0,0,-2.6377782931673566
+Self-training SVM,train,1,1,0.41448910594809085
+Self-training SVM,train,1,1,3.7321478001011097
+Self-training SVM,train,0,0,-1.3907524144590846
+Self-training SVM,train,1,1,2.6942881319743157
+Self-training SVM,train,1,1,0.7090105806019821
+Self-training SVM,train,0,0,-1.4942361277548284
+Self-training SVM,train,0,0,-2.2431584155169784
+Self-training SVM,train,0,0,-1.1093853902331996
+Self-training SVM,train,0,0,-2.5741929180232135
+Self-training SVM,train,0,0,-1.025703289457534
+Self-training SVM,train,0,0,-1.709969131203589
+Self-training SVM,train,0,1,0.3173230846706176
+Self-training SVM,train,0,0,-0.31081565658505833
+Self-training SVM,train,0,0,-1.2027312269682766
+Self-training SVM,train,1,0,-1.2051881322898803
+Self-training SVM,train,0,0,-1.2916381012399187
+Self-training SVM,train,0,0,-2.1042876967377926
+Self-training SVM,train,1,1,4.580932815298432
+Self-training SVM,train,0,0,-1.2642333404371242
+Self-training SVM,train,1,1,4.1508208879201165
+Self-training SVM,train,0,0,-2.2644794359643687
+Self-training SVM,train,0,0,-1.4661674049322826
+Self-training SVM,train,0,0,-2.2670126487804523
+Self-training SVM,train,0,0,-3.0840939839304475
+Self-training SVM,train,0,0,-2.549738291421169
+Self-training SVM,train,0,0,-2.1085148890122976
+Self-training SVM,train,0,0,-1.781998002137144
+Self-training SVM,train,0,0,-1.4693412135183486
+Self-training SVM,train,0,0,-1.7043770572257249
+Self-training SVM,train,0,0,-2.722402894291416
+Self-training SVM,train,0,0,-2.4752572950860734
+Self-training SVM,train,0,0,-2.7819010172407244
+Self-training SVM,train,1,1,1.5784228316982776
+Self-training SVM,train,0,0,-0.6880315377117734
+Self-training SVM,train,0,0,-2.3629108082114727
+Self-training SVM,train,0,0,-1.557550139276274
+Self-training SVM,train,1,1,1.912214593572739
+Self-training SVM,train,0,0,-1.57815373942065
+Self-training SVM,train,0,0,-1.9241391929208946
+Self-training SVM,train,0,0,-1.806472872441644
+Self-training SVM,train,0,0,-2.4193649924658645
+Self-training SVM,train,1,1,1.2646896090839401
+Self-training SVM,train,1,1,0.81367572067114
+Self-training SVM,train,1,1,0.6707601285224062
+Self-training SVM,train,0,0,-0.7648127781957793
+Self-training SVM,train,0,0,-1.8303980709257182
+Self-training SVM,train,0,0,-2.5277912902460944
+Self-training SVM,train,0,0,-2.0111353802938328
+Self-training SVM,train,1,1,2.4528741028739227
+Self-training SVM,train,0,0,-2.234106921114446
+Self-training SVM,train,1,1,3.4952586602098936
+Self-training SVM,train,0,0,-1.8732193371346129
+Self-training SVM,train,1,1,6.3492646423660855
+Self-training SVM,train,0,0,-0.21043175584497842
+Self-training SVM,train,0,0,-1.8208747688606581
+Self-training SVM,train,0,0,-1.693836566764325
+Self-training SVM,train,1,1,3.1840863535582424
+Self-training SVM,train,0,0,-1.5990340413286885
+Self-training SVM,train,0,0,-2.335889862644369
+Self-training SVM,train,0,0,-1.7012405500756356
+Self-training SVM,train,0,0,-0.6277743834932628
+Self-training SVM,train,0,0,-1.9960725472274978
+Self-training SVM,train,0,0,-1.922172646612904
+Self-training SVM,train,0,0,-1.9802395098095844
+Self-training SVM,train,1,1,2.043928421906587
+Self-training SVM,train,1,1,7.524240344436589
+Self-training SVM,train,1,1,1.6962364640716803
+Self-training SVM,train,0,0,-2.225734683389366
+Self-training SVM,train,0,0,-1.2526997017617176
+Self-training SVM,train,0,0,-0.6762331460758039
+Self-training SVM,train,0,0,-1.7698521359980661
+Self-training SVM,train,0,0,-2.121310182293664
+Self-training SVM,train,0,0,-2.1879744601939737
+Self-training SVM,train,0,0,-1.360874519640948
+Self-training SVM,train,0,0,-0.4071808320933279
+Self-training SVM,train,0,0,-1.7403571170274938
+Self-training SVM,train,1,1,2.4564713174515953
+Self-training SVM,train,1,1,4.035301702169597
+Self-training SVM,train,0,0,-1.1186468373399898
+Self-training SVM,train,1,1,6.013623036942066
+Self-training SVM,train,1,1,5.034529676694369
+Self-training SVM,train,1,1,2.5481211360871443
+Self-training SVM,train,0,0,-1.7228425855744143
+Self-training SVM,train,1,1,3.0800445837388155
+Self-training SVM,train,0,0,-1.6555952067851774
+Self-training SVM,train,0,0,-0.8009418888591477
+Self-training SVM,train,0,0,-1.0043829442215302
+Self-training SVM,train,0,0,-0.9927370140627992
+Self-training SVM,train,0,0,-1.389200060407867
+Self-training SVM,train,1,1,0.9953256791342222
+Self-training SVM,train,0,0,-2.1671920741112345
+Self-training SVM,train,0,0,-1.1408646307132075
+Self-training SVM,train,0,0,-1.7725842660144617
+Self-training SVM,train,1,1,0.05157808505263349
+Self-training SVM,train,0,0,-1.7678139044192789
+Self-training SVM,train,0,0,-1.8676117531969956
+Self-training SVM,train,0,0,-1.7826413304294684
+Self-training SVM,train,0,0,-2.493636533483832
+Self-training SVM,train,0,0,-2.241928161038092
+Self-training SVM,train,1,1,2.637934990944379
+Self-training SVM,train,1,1,4.700291206060195
+Self-training SVM,train,0,0,-1.3727039700180943
+Self-training SVM,train,0,0,-1.7280561573832798
+Self-training SVM,train,0,0,-0.612570609536035
+Self-training SVM,train,0,0,-1.5488655535138882
+Self-training SVM,train,0,0,-2.2842866220204963
+Self-training SVM,train,0,0,-1.5830585872614842
+Self-training SVM,train,1,1,2.639465633430004
+Self-training SVM,train,0,0,-1.5074559331579749
+Self-training SVM,train,0,0,-1.6764626575615849
+Self-training SVM,train,0,0,-2.1318310111029493
+Self-training SVM,train,0,0,-0.9415262071149465
+Self-training SVM,train,1,1,1.7400876457779537
+Self-training SVM,train,0,0,-0.9552893536758387
+Self-training SVM,train,0,0,-1.3911089349887444
+Self-training SVM,train,0,0,-1.7904589918716127
+Self-training SVM,train,1,1,0.5013581088569019
+Self-training SVM,train,0,0,-1.183942682546473
+Self-training SVM,train,0,0,-1.4405425841056538
+Self-training SVM,train,0,0,-2.037809820576737
+Self-training SVM,train,0,0,-1.6640521946417557
+Self-training SVM,train,0,0,-0.2193901861724602
+Self-training SVM,train,0,0,-1.145109554332459
+Self-training SVM,train,0,0,-1.5110069473277274
+Self-training SVM,train,0,0,-1.1420099065757017
+Self-training SVM,train,0,0,-2.097688650242459
+Self-training SVM,train,1,1,1.4271646301245935
+Self-training SVM,train,0,0,-1.6377322476624312
+Self-training SVM,train,1,1,2.42541462316716
+Self-training SVM,train,1,1,2.977316039000801
+Self-training SVM,train,0,0,-1.2435464358970127
+Self-training SVM,train,1,1,0.42164659936205134
+Self-training SVM,train,0,0,-1.142675222330411
+Self-training SVM,train,0,0,-1.1639462172079666
+Self-training SVM,train,0,0,-1.223299098016347
+Self-training SVM,train,0,0,-1.909479664186153
+Self-training SVM,train,0,0,-0.9230747357128289
+Self-training SVM,train,1,1,1.9005639631561695
+Self-training SVM,train,0,0,-2.03258534364477
+Self-training SVM,train,0,0,-2.6075787285364025
+Self-training SVM,train,0,0,-0.8076604740296287
+Self-training SVM,train,1,1,2.6198757659482106
+Self-training SVM,train,0,0,-0.8430379558841523
+Self-training SVM,train,1,1,1.8992267385301247
+Self-training SVM,train,0,0,-1.034167903770312
+Self-training SVM,train,0,0,-1.1631631207348816
+Self-training SVM,train,0,0,-1.3867269757943117
+Self-training SVM,train,0,0,-0.3379624769229177
+Self-training SVM,train,0,0,-1.115604209512058
+Self-training SVM,train,0,0,-1.2243522099207873
+Self-training SVM,train,0,0,-1.7391299231498925
+Self-training SVM,train,1,1,3.4117094323177786
+Self-training SVM,train,1,1,12.621842339030744
+Self-training SVM,train,0,0,-0.961397517345431
+Self-training SVM,train,0,0,-0.2677194879536658
+Self-training SVM,train,0,0,-0.433051702282224
+Self-training SVM,train,0,0,-1.982674587526723
+Self-training SVM,train,1,1,3.0201476302231236
+Self-training SVM,train,0,0,-0.41822432922357644
+Self-training SVM,train,0,0,-1.58723569726441
+Self-training SVM,train,0,0,-0.537261096769998
+Self-training SVM,train,0,0,-0.9327807505488336
+Self-training SVM,train,0,0,-1.1504463924807926
+Self-training SVM,train,0,0,-1.4853997754093164
+Self-training SVM,train,0,0,-0.34385804235914663
+Self-training SVM,train,0,0,-1.8489952494312913
+Self-training SVM,train,1,1,0.9138474633038973
+Self-training SVM,train,0,0,-1.8406471459056772
+Self-training SVM,train,0,0,-0.9673197333582058
+Self-training SVM,train,0,0,-1.2369168260643308
+Self-training SVM,train,0,0,-0.8738511823691719
+Self-training SVM,train,0,0,-0.4551247938828339
+Self-training SVM,train,0,0,-1.1945851407518295
+Self-training SVM,train,0,0,-1.2095420190910466
+Self-training SVM,train,0,0,-0.6120959360860001
+Self-training SVM,train,1,1,2.0876909747252093
+Self-training SVM,train,0,0,-2.6056086793991207
+Self-training SVM,train,0,0,-1.4139814381216549
+Self-training SVM,train,0,0,-0.6050883176244453
+Self-training SVM,train,0,0,-1.4023025543769203
+Self-training SVM,train,1,1,2.335097777643093
+Self-training SVM,train,1,1,3.15634231539715
+Self-training SVM,train,0,0,-0.8274465147482937
+Self-training SVM,train,1,1,1.1355492462291112
+Self-training SVM,train,0,0,-1.307754504357598
+Self-training SVM,train,1,1,6.10000902929693
+Self-training SVM,train,0,0,-1.4407022875800823
+Self-training SVM,train,0,0,-1.3509754990656073
+Self-training SVM,train,0,0,-1.7626040876821663
+Self-training SVM,train,1,1,1.5997476718863588
+Self-training SVM,train,0,0,-1.9290195227433082
+Self-training SVM,train,0,0,-1.7041667998171564
+Self-training SVM,train,1,1,1.0949951481927012
+Self-training SVM,train,0,0,-0.8213193305835823
+Self-training SVM,train,0,0,-1.4331981948546142
+Self-training SVM,train,1,1,2.0360176444505997
+Self-training SVM,train,1,1,2.076815165703048
+Self-training SVM,train,0,0,-0.695547591332382
+Self-training SVM,train,0,0,-1.0828070789468172
+Self-training SVM,train,0,0,-1.662669296143839
+Self-training SVM,train,1,1,5.910786929369375
+Self-training SVM,train,0,0,-2.191597353841212
+Self-training SVM,train,0,0,-2.4296590515691516
+Self-training SVM,train,0,0,-1.0037193447543267
+Self-training SVM,train,0,0,-1.846341697041825
+Self-training SVM,train,0,0,-1.0377205365339566
+Self-training SVM,train,0,0,-1.1115503217895166
+Self-training SVM,train,0,0,-1.3777396941317834
+Self-training SVM,train,1,1,2.7642375434955326
+Self-training SVM,train,0,0,-1.8594392634130616
+Self-training SVM,train,1,1,3.393277425106728
+Self-training SVM,train,0,0,-0.5004017503076278
+Self-training SVM,train,0,0,-1.9117771937979937
+Self-training SVM,train,0,1,0.1718175253482087
+Self-training SVM,train,0,0,-0.26585928459708325
+Self-training SVM,train,0,0,-0.8380811573886371
+Self-training SVM,train,0,0,-1.2885932473309794
+Self-training SVM,train,0,0,-0.7843213563335809
+Self-training SVM,train,0,0,-2.5445145246709404
+Self-training SVM,train,0,0,-2.156360961839332
+Self-training SVM,train,0,0,-2.1163137220761805
+Self-training SVM,train,0,0,-0.9831705496253942
+Self-training SVM,train,0,0,-2.3298906716657113
+Self-training SVM,train,0,0,-1.4045017345115922
+Self-training SVM,train,0,0,-0.8967916254244479
+Self-training SVM,train,0,0,-0.8110624609684797
+Self-training SVM,train,0,0,-1.1659667949147732
+Self-training SVM,train,0,0,-2.5056559278995802
+Self-training SVM,train,0,0,-0.6970545649652448
+Self-training SVM,train,0,0,-0.9299520288957376
+Self-training SVM,train,0,0,-0.3401826106729704
+Self-training SVM,train,0,0,-1.8968671330180558
+Self-training SVM,train,1,1,4.709983084885881
+Self-training SVM,train,1,1,3.257707940119382
+Self-training SVM,train,1,1,1.085196347460185
+Self-training SVM,train,1,1,5.5516370469458085
+Self-training SVM,test,1,1,2.157947948438387
+Self-training SVM,test,1,1,1.6312291973730513
+Self-training SVM,test,1,1,0.1337677508066544
+Self-training SVM,test,1,1,2.567106860492654
+Self-training SVM,test,0,0,-0.9325353082312362
+Self-training SVM,test,1,1,0.08784208864025318
+Self-training SVM,test,1,0,-0.6301661541421639
+Self-training SVM,test,1,1,4.739408593576944
+Self-training SVM,test,1,1,0.10574580931462389
+Self-training SVM,test,0,0,-1.557619590398985
+Self-training SVM,test,0,0,-0.5845670367957214
+Self-training SVM,test,1,1,3.9972641106119124
+Self-training SVM,test,1,1,1.9233673922343422
+Self-training SVM,test,0,0,-1.5750660273455512
+Self-training SVM,test,1,1,0.01863285259281648
+Self-training SVM,test,0,0,-1.5904655517402975
+Self-training SVM,test,0,0,-1.6816098038258447
+Self-training SVM,test,0,1,0.20554416374124232
+Self-training SVM,test,0,0,-1.1661141374023445
+Self-training SVM,test,0,0,-1.1360346419251053
+Self-training SVM,test,0,0,-1.7598593202588224
+Self-training SVM,test,1,1,1.6160370674510802
+Self-training SVM,test,1,1,2.9654731135068157
+Self-training SVM,test,1,0,-0.7453986247115458
+Self-training SVM,test,0,0,-1.620503072191228
+Self-training SVM,test,0,0,-2.097852504372304
+Self-training SVM,test,0,0,-3.1184411142947073
+Self-training SVM,test,0,0,-1.1644320893030047
+Self-training SVM,test,0,0,-0.6881421316795092
+Self-training SVM,test,0,0,-0.66591809577379
+Self-training SVM,test,0,0,-1.4492180268206292
+Self-training SVM,test,0,0,-2.9929131929738393
+Self-training SVM,test,1,1,1.077368573832069
+Self-training SVM,test,1,1,3.729500857618468
+Self-training SVM,test,1,1,0.8748573783702613
+Self-training SVM,test,0,0,-3.2223322536916625
+Self-training SVM,test,1,1,1.1522886168355728
+Self-training SVM,test,0,0,-2.1769931097274333
+Self-training SVM,test,0,0,-2.0765112163299473
+Self-training SVM,test,1,1,0.9551319787404685
+Self-training SVM,test,1,1,1.2285227418379836
+Self-training SVM,test,1,1,2.899557402366354
+Self-training SVM,test,1,0,-0.06293734209933792
+Self-training SVM,test,0,0,-2.1919352807717414
+Self-training SVM,test,1,1,7.963403599013958
+Self-training SVM,test,0,0,-2.5247859687833905
+Self-training SVM,test,0,0,-2.4613226325182156
+Self-training SVM,test,0,0,-0.7949348160477019
+Self-training SVM,test,0,0,-1.3199829837957966
+Self-training SVM,test,1,1,4.775857872256715
+Self-training SVM,test,1,1,4.278362514188022
+Self-training SVM,test,1,1,0.009515498361849829
+Self-training SVM,test,1,1,2.4623779316227012
+Self-training SVM,test,1,1,3.1410744517465248
+Self-training SVM,test,1,1,1.92599691979957
+Self-training SVM,test,0,0,-1.4786180202513899
+Self-training SVM,test,1,1,5.230070299667585
+Self-training SVM,test,0,0,-1.6139949879650435
+Self-training SVM,test,0,0,-1.3677878499264067
+Self-training SVM,test,0,0,-1.5209713973966799
+Self-training SVM,test,0,0,-2.3237312124480005
+Self-training SVM,test,0,0,-2.0648789366103277
+Self-training SVM,test,0,0,-3.199575381446734
+Self-training SVM,test,0,0,-1.9263608353008959
+Self-training SVM,test,0,0,-2.6129509191930755
+Self-training SVM,test,1,1,4.87665162300162
+Self-training SVM,test,0,0,-1.9549448457724143
+Self-training SVM,test,0,0,-1.523788230854072
+Self-training SVM,test,0,0,-1.4756536872883321
+Self-training SVM,test,1,1,1.5059434437828476
+Self-training SVM,test,0,0,-1.2421099829566467
+Self-training SVM,test,0,0,-1.530450640509086
+Self-training SVM,test,1,1,2.074026938606658
+Self-training SVM,test,0,0,-2.090390355669883
+Self-training SVM,test,0,0,-1.4699831501861491
+Self-training SVM,test,0,0,-0.8053363476013228
+Self-training SVM,test,0,0,-2.489467618719434
+Self-training SVM,test,0,1,0.030063223188712736
+Self-training SVM,test,1,1,4.479317412662499
+Self-training SVM,test,0,0,-1.3471407322398419
+Self-training SVM,test,0,0,-1.4851622741186727
+Self-training SVM,test,0,0,-0.6334846856591342
+Self-training SVM,test,0,0,-2.396942492617597
+Self-training SVM,test,0,0,-2.6956658587225415
+Self-training SVM,test,1,1,0.6402337103115266
+Self-training SVM,test,0,0,-0.6940966767130512
+Self-training SVM,test,1,1,3.5546569851814587
+Self-training SVM,test,0,0,-1.3515087259916139
+Self-training SVM,test,0,0,-0.39153603634895306
+Self-training SVM,test,0,0,-1.5731966241335833
+Self-training SVM,test,0,0,-1.3062305092462656
+Self-training SVM,test,0,0,-2.0773211627804304
+Self-training SVM,test,0,0,-1.879444976906645
+Self-training SVM,test,0,0,-1.3299016539956707
+Self-training SVM,test,1,1,3.1805621106478483
+Self-training SVM,test,1,1,0.12978559442420967
+Self-training SVM,test,0,0,-1.1566645336924388
+Self-training SVM,test,0,0,-0.8416294441185816
+Self-training SVM,test,0,0,-1.472878628435989
+Self-training SVM,test,0,0,-0.8141470138470992
+Self-training SVM,test,1,0,-0.16699559003991976
+Self-training SVM,test,0,0,-2.422692311604136
+Self-training SVM,test,0,0,-0.6068768561909553
+Self-training SVM,test,0,0,-0.43696840359067474
+Self-training SVM,test,0,0,-1.9181418049095431
+Self-training SVM,test,1,0,-0.0715541169955495
+Self-training SVM,test,0,0,-1.4366735232282313
+Self-training SVM,test,0,0,-1.9921752304352665
+Self-training SVM,test,0,0,-2.194632017224114
+Self-training SVM,test,0,0,-1.5152862814655135
+Self-training SVM,test,1,1,2.6194014138443293
+Self-training SVM,test,1,1,4.8811620187993325
+Self-training SVM,test,0,0,-2.139829882494293
+K-means,train,1,1,0.7006390853592114
+K-means,train,1,1,0.5813025312384008
+K-means,train,1,1,0.7214696113166535
+K-means,train,1,1,0.6163245629701627
+K-means,train,1,1,0.6254242507433373
+K-means,train,1,1,0.5641487116335514
+K-means,train,1,1,0.5452675669240404
+K-means,train,1,1,0.6090475284442994
+K-means,train,1,1,0.621872223073692
+K-means,train,1,0,0.4129931984400118
+K-means,train,1,1,0.647985582599248
+K-means,train,1,1,0.6272185963865483
+K-means,train,1,1,0.6265835938613761
+K-means,train,1,0,0.47247745329071683
+K-means,train,1,1,0.6727336725138268
+K-means,train,0,0,0.34967176532742184
+K-means,train,0,0,0.2929362205015564
+K-means,train,1,1,0.6410717680792282
+K-means,train,1,1,0.6409142439619192
+K-means,train,1,1,0.6851572366479234
+K-means,train,1,1,0.6824716031138844
+K-means,train,1,1,0.6364791610875637
+K-means,train,1,1,0.5969161819487012
+K-means,train,1,1,0.6665316717671851
+K-means,train,1,1,0.5405771420389347
+K-means,train,1,1,0.7222114688227587
+K-means,train,1,1,0.5618784010666116
+K-means,train,1,1,0.6931291042706194
+K-means,train,1,1,0.68665570753192
+K-means,train,1,1,0.6265389143902164
+K-means,train,1,1,0.6123589881987498
+K-means,train,1,1,0.5269212820460569
+K-means,train,0,0,0.29918421773337356
+K-means,train,1,1,0.5261761255282253
+K-means,train,1,0,0.4623431796534056
+K-means,train,1,1,0.5111395185308969
+K-means,train,1,1,0.703985818869037
+K-means,train,0,0,0.2708676202070918
+K-means,train,1,1,0.5576667212859036
+K-means,train,0,0,0.2788405769440206
+K-means,train,0,0,0.30475909986190164
+K-means,train,0,0,0.274630570012774
+K-means,train,1,1,0.6158001946488219
+K-means,train,1,0,0.4327917233575299
+K-means,train,0,0,0.28992853719016565
+K-means,train,1,1,0.5877515154646354
+K-means,train,0,0,0.285607732859282
+K-means,train,0,0,0.30582311383438704
+K-means,train,0,0,0.3394370039341089
+K-means,train,0,0,0.33032497055543414
+K-means,train,0,0,0.3350460242543503
+K-means,train,1,1,0.5488524116349677
+K-means,train,1,1,0.573132404907822
+K-means,train,0,0,0.31808988229867025
+K-means,train,0,0,0.2792978627286619
+K-means,train,0,1,0.5422481062336185
+K-means,train,0,0,0.2885251293871125
+K-means,train,1,1,0.592628107283404
+K-means,train,0,0,0.40793721436093866
+K-means,train,1,1,0.6876461721384789
+K-means,train,1,0,0.4333047178992977
+K-means,train,1,1,0.5190214935011159
+K-means,train,0,0,0.4027338131304444
+K-means,train,1,1,0.685605760576683
+K-means,train,1,1,0.6968291868913424
+K-means,train,0,0,0.2963575781473248
+K-means,train,0,0,0.3500499397964057
+K-means,train,0,1,0.5213297536629194
+K-means,train,1,1,0.729711694717265
+K-means,train,1,1,0.6526798541557818
+K-means,train,0,0,0.310472994740838
+K-means,train,1,1,0.6303075755488408
+K-means,train,1,0,0.4608561776712529
+K-means,train,1,1,0.6532929017227371
+K-means,train,0,0,0.3687356304546013
+K-means,train,0,0,0.4934643635421012
+K-means,train,0,0,0.345218435580289
+K-means,train,1,0,0.46970299359709883
+K-means,train,0,0,0.33100270158173833
+K-means,train,0,0,0.31496586410123206
+K-means,train,1,1,0.629767789052789
+K-means,train,1,1,0.6605839320776254
+K-means,train,0,0,0.29384566344292656
+K-means,train,0,0,0.29001500129871227
+K-means,train,0,0,0.3109805117811236
+K-means,train,1,0,0.42461694766414454
+K-means,train,0,0,0.30406253671779293
+K-means,train,0,0,0.3024323594310593
+K-means,train,0,0,0.29306911899548116
+K-means,train,1,1,0.5929891539621728
+K-means,train,0,0,0.39526126998401273
+K-means,train,1,1,0.7317013147383752
+K-means,train,0,0,0.33865813957191443
+K-means,train,0,0,0.31352201421990367
+K-means,train,0,0,0.41388001999025664
+K-means,train,0,0,0.35453188924545836
+K-means,train,0,0,0.34795327555749317
+K-means,train,0,0,0.35079568919814835
+K-means,train,1,1,0.6315020542361572
+K-means,train,1,1,0.6797172244418636
+K-means,train,1,0,0.4900143855476858
+K-means,train,0,0,0.32366552430777595
+K-means,train,1,1,0.6339565616781071
+K-means,train,1,1,0.6988779244843466
+K-means,train,0,0,0.33989096825677473
+K-means,train,1,0,0.43418604204682015
+K-means,train,0,1,0.5134433677130898
+K-means,train,0,0,0.33448453851286974
+K-means,train,1,1,0.5545075215030475
+K-means,train,1,1,0.5364220187367132
+K-means,train,0,0,0.41870702597946236
+K-means,train,1,1,0.5825025154937069
+K-means,train,0,0,0.28134304124995024
+K-means,train,1,1,0.5725890966771447
+K-means,train,1,1,0.5065315817140429
+K-means,train,0,0,0.30181565342021144
+K-means,train,0,0,0.271047135410622
+K-means,train,0,0,0.3807092705460003
+K-means,train,1,1,0.5394819001594442
+K-means,train,0,0,0.4225729701844277
+K-means,train,0,0,0.30976079569640963
+K-means,train,0,0,0.3559452543127605
+K-means,train,0,0,0.43409850780132875
+K-means,train,0,1,0.5526666786444543
+K-means,train,0,0,0.2839418576299951
+K-means,train,0,0,0.37365745454689814
+K-means,train,0,0,0.29158746705582417
+K-means,train,1,1,0.6589374153496204
+K-means,train,0,0,0.4073329709259921
+K-means,train,0,0,0.2854739043596881
+K-means,train,0,0,0.2752814663651675
+K-means,train,1,1,0.5799677745848334
+K-means,train,1,1,0.7161161516140709
+K-means,train,0,0,0.34976779629788735
+K-means,train,1,1,0.6729427325138806
+K-means,train,0,0,0.33729574287102376
+K-means,train,0,0,0.3235095692971748
+K-means,train,1,0,0.3862436674128052
+K-means,train,0,0,0.29941760402217016
+K-means,train,0,0,0.27743943072739696
+K-means,train,0,0,0.44725035923372736
+K-means,train,1,1,0.6471624661475348
+K-means,train,0,0,0.30103711656682924
+K-means,train,0,0,0.28823045567936256
+K-means,train,1,1,0.7107380534791767
+K-means,train,1,1,0.7275229758384117
+K-means,train,1,0,0.43861341417001504
+K-means,train,0,0,0.2988671068286285
+K-means,train,0,0,0.29117442644596286
+K-means,train,0,0,0.28461392746226255
+K-means,train,1,1,0.6124620673144713
+K-means,train,0,0,0.32944134005936976
+K-means,train,0,0,0.3150966378246309
+K-means,train,1,1,0.5283641367791894
+K-means,train,1,1,0.6022659158866699
+K-means,train,0,0,0.29598393620869257
+K-means,train,1,1,0.5618052807296336
+K-means,train,1,0,0.4874350319024594
+K-means,train,1,1,0.6404413109465251
+K-means,train,0,0,0.3389420445797708
+K-means,train,1,1,0.5758800847202877
+K-means,train,1,1,0.7295846708147719
+K-means,train,0,0,0.36334903703530247
+K-means,train,1,0,0.4614789470136201
+K-means,train,0,0,0.4603368853889768
+K-means,train,0,0,0.37613638312750375
+K-means,train,1,1,0.6480933258149835
+K-means,train,0,0,0.27648052770716386
+K-means,train,1,1,0.5317611524573648
+K-means,train,1,1,0.5636086517881383
+K-means,train,1,1,0.523526185708499
+K-means,train,0,0,0.38647115676313876
+K-means,train,0,0,0.2954963606338291
+K-means,train,1,1,0.6705408383383317
+K-means,train,1,1,0.6209791413066932
+K-means,train,0,0,0.3369799711756718
+K-means,train,0,0,0.3817229731064084
+K-means,train,0,0,0.2929627585954548
+K-means,train,1,1,0.5699189774877371
+K-means,train,0,0,0.3093153213124828
+K-means,train,0,0,0.38901468883295826
+K-means,train,0,0,0.4259016694965663
+K-means,train,0,0,0.3737544837596782
+K-means,train,1,1,0.5908640139103775
+K-means,train,1,1,0.6617739004568667
+K-means,train,0,0,0.3100729798541739
+K-means,train,0,0,0.34066813168909665
+K-means,train,1,1,0.6199933195302231
+K-means,train,0,0,0.28420219727850227
+K-means,train,0,0,0.3232316267138551
+K-means,train,1,1,0.7139752256012604
+K-means,train,1,1,0.5709140747721568
+K-means,train,0,0,0.42987707877555137
+K-means,train,1,1,0.613859189132764
+K-means,train,0,0,0.3199992080571642
+K-means,train,0,0,0.48532178196993353
+K-means,train,1,1,0.6655668195612362
+K-means,train,0,0,0.2990569304436523
+K-means,train,0,0,0.4943813580295858
+K-means,train,0,0,0.3298686132860098
+K-means,train,0,0,0.29922227191922873
+K-means,train,0,0,0.27634022484637527
+K-means,train,1,1,0.5642063551083019
+K-means,train,1,1,0.6566462951286963
+K-means,train,1,1,0.7027713078034322
+K-means,train,1,1,0.6571377393765955
+K-means,train,1,1,0.6881389894883824
+K-means,train,1,0,0.4156981382095151
+K-means,train,1,0,0.3764094181325205
+K-means,train,1,1,0.5754702008952747
+K-means,train,1,1,0.6463420985139038
+K-means,train,0,0,0.3299794461368723
+K-means,train,0,0,0.32652466114972534
+K-means,train,0,0,0.3675852284949635
+K-means,train,0,0,0.30304209655399206
+K-means,train,0,0,0.3002458006371784
+K-means,train,0,0,0.2892645934433984
+K-means,train,1,0,0.4815145233098083
+K-means,train,0,0,0.3761534717570196
+K-means,train,0,0,0.2739544305018777
+K-means,train,1,0,0.4723784993646932
+K-means,train,1,1,0.6982489181623573
+K-means,train,0,0,0.3161788611783638
+K-means,train,1,1,0.6830583075137214
+K-means,train,1,1,0.6270369359879102
+K-means,train,0,0,0.3639319921916529
+K-means,train,0,0,0.27539063957964416
+K-means,train,0,0,0.37855052993648375
+K-means,train,0,0,0.29863195020698213
+K-means,train,0,0,0.4286683344520588
+K-means,train,0,0,0.29606811158341384
+K-means,train,0,1,0.506707115603793
+K-means,train,0,0,0.42348205824419044
+K-means,train,0,0,0.3495223831670383
+K-means,train,1,0,0.3103811809772414
+K-means,train,0,0,0.3319334173221658
+K-means,train,0,0,0.28933435437587607
+K-means,train,1,1,0.7146099828003888
+K-means,train,0,0,0.32056569392289413
+K-means,train,1,1,0.7122403836691462
+K-means,train,0,0,0.2855091840457558
+K-means,train,0,0,0.31253842296402257
+K-means,train,0,0,0.2870982816024885
+K-means,train,0,0,0.27078841987329516
+K-means,train,0,0,0.29863980079745117
+K-means,train,0,0,0.29366668540740215
+K-means,train,0,0,0.28222477517323125
+K-means,train,0,0,0.3161226804283733
+K-means,train,0,0,0.31513102521118436
+K-means,train,0,0,0.29656027599738033
+K-means,train,0,0,0.3342435271688353
+K-means,train,0,0,0.27982260389418656
+K-means,train,1,1,0.5894309224005597
+K-means,train,0,0,0.47645317378117724
+K-means,train,0,0,0.2962590981255788
+K-means,train,0,0,0.3559275467600099
+K-means,train,1,1,0.5502186047557179
+K-means,train,0,0,0.3539362069077387
+K-means,train,0,0,0.28044146583696117
+K-means,train,0,0,0.28693741268457673
+K-means,train,0,0,0.27572166966759676
+K-means,train,1,1,0.6051735092694803
+K-means,train,1,1,0.5437316885547806
+K-means,train,1,1,0.5776783741556375
+K-means,train,0,0,0.3840008584517619
+K-means,train,0,0,0.31046585885029504
+K-means,train,0,0,0.2682892366528998
+K-means,train,0,0,0.27668719715714024
+K-means,train,1,1,0.6267970145386629
+K-means,train,0,0,0.3202956199372655
+K-means,train,1,1,0.6796879753453442
+K-means,train,0,0,0.2893956221914161
+K-means,train,1,1,0.693280688941271
+K-means,train,0,0,0.449906008675234
+K-means,train,0,0,0.3432073326741209
+K-means,train,0,0,0.3308060256895703
+K-means,train,1,1,0.6802818592716823
+K-means,train,0,0,0.3236186738996571
+K-means,train,0,0,0.33118326032204964
+K-means,train,0,0,0.2752917869167146
+K-means,train,0,0,0.38093540254538977
+K-means,train,0,0,0.28907650388048167
+K-means,train,0,0,0.3384832974843225
+K-means,train,0,0,0.27757551934240837
+K-means,train,1,1,0.65794528721488
+K-means,train,1,1,0.7230616761736701
+K-means,train,1,1,0.5565192355383429
+K-means,train,0,0,0.3015350901457319
+K-means,train,0,0,0.36139370129615966
+K-means,train,0,0,0.4351030546301075
+K-means,train,0,0,0.29592320604828326
+K-means,train,0,0,0.2987922309238498
+K-means,train,0,0,0.28596717394494114
+K-means,train,0,0,0.3055945231049213
+K-means,train,0,0,0.40426552369507573
+K-means,train,0,0,0.29772015105019906
+K-means,train,1,1,0.6039854348712274
+K-means,train,1,1,0.6919819227393391
+K-means,train,0,0,0.30517764051773927
+K-means,train,1,1,0.6228790245901344
+K-means,train,1,1,0.7106040843279742
+K-means,train,1,1,0.6653729835661274
+K-means,train,0,0,0.34111073976888184
+K-means,train,1,1,0.6398355194397063
+K-means,train,0,0,0.3138193079408565
+K-means,train,0,0,0.44708841780851905
+K-means,train,0,1,0.5023202753350547
+K-means,train,0,0,0.337775437377083
+K-means,train,0,0,0.35254684050031454
+K-means,train,1,1,0.5920638122522723
+K-means,train,0,0,0.28614011607571604
+K-means,train,0,0,0.39075246799963553
+K-means,train,0,0,0.33343858727368697
+K-means,train,1,0,0.4189813567244363
+K-means,train,0,0,0.32270427083952047
+K-means,train,0,0,0.30865197154544544
+K-means,train,0,0,0.3885552283633421
+K-means,train,0,0,0.2926003765597839
+K-means,train,0,0,0.30467509766102474
+K-means,train,1,1,0.6879213838768018
+K-means,train,1,1,0.7320978709488545
+K-means,train,0,0,0.3121234407957284
+K-means,train,0,0,0.30706544736477376
+K-means,train,0,0,0.4232487228160529
+K-means,train,0,0,0.3287161790078043
+K-means,train,0,0,0.2840462242866003
+K-means,train,0,0,0.27463684733499194
+K-means,train,1,1,0.6964395108067251
+K-means,train,0,0,0.3228370334839355
+K-means,train,0,0,0.3060021831917296
+K-means,train,0,0,0.2877336396279318
+K-means,train,0,0,0.3402398908088813
+K-means,train,1,1,0.6422311776312117
+K-means,train,0,0,0.32357529637799126
+K-means,train,0,0,0.32462327624441034
+K-means,train,0,0,0.29173682299448744
+K-means,train,1,0,0.40337933916468754
+K-means,train,0,0,0.3169275411105692
+K-means,train,0,0,0.3315773524654354
+K-means,train,0,0,0.3042253415065042
+K-means,train,0,0,0.2859386019659887
+K-means,train,0,1,0.5170458930518109
+K-means,train,0,0,0.34136679162614214
+K-means,train,0,0,0.34276507261627653
+K-means,train,0,0,0.3126608282301342
+K-means,train,0,0,0.2836006160405346
+K-means,train,1,1,0.6595805131768807
+K-means,train,0,0,0.3614817669147781
+K-means,train,1,1,0.6924666324472153
+K-means,train,1,1,0.681562241177264
+K-means,train,0,0,0.3265435929859542
+K-means,train,1,1,0.5203473522739542
+K-means,train,0,0,0.2975768664801353
+K-means,train,0,0,0.30730734209493793
+K-means,train,0,0,0.30812143137939846
+K-means,train,0,0,0.31128563782046664
+K-means,train,0,0,0.4222001499574097
+K-means,train,1,1,0.587449295763488
+K-means,train,0,0,0.302534696262065
+K-means,train,0,0,0.29715405089898766
+K-means,train,0,0,0.3657488542324199
+K-means,train,1,1,0.646538588302689
+K-means,train,0,0,0.3522636140204719
+K-means,train,1,1,0.5981626289025068
+K-means,train,0,0,0.34852438937330155
+K-means,train,0,0,0.3825169815815261
+K-means,train,0,0,0.30536810185063523
+K-means,train,0,0,0.3847034450647436
+K-means,train,0,0,0.3280545669905755
+K-means,train,0,0,0.31550448278452836
+K-means,train,0,0,0.30916657569966616
+K-means,train,1,1,0.6097870513080739
+K-means,train,1,1,0.6983864467374482
+K-means,train,0,0,0.34531081085156357
+K-means,train,0,0,0.49462976318627794
+K-means,train,0,0,0.41102808374144745
+K-means,train,0,0,0.27594853876559033
+K-means,train,1,1,0.6742957906647233
+K-means,train,0,0,0.46536128703081914
+K-means,train,0,0,0.2962937698658833
+K-means,train,0,0,0.34588141372976716
+K-means,train,0,0,0.38485098577960075
+K-means,train,0,0,0.34223709898432997
+K-means,train,0,0,0.33643114120236045
+K-means,train,0,0,0.4064851824317492
+K-means,train,0,0,0.3163092273789131
+K-means,train,1,1,0.6444442895457473
+K-means,train,0,0,0.28811811227122525
+K-means,train,0,0,0.3254028980965599
+K-means,train,0,0,0.38895179012683656
+K-means,train,0,0,0.47451806290577425
+K-means,train,0,1,0.5059897895345904
+K-means,train,0,0,0.3439231716511237
+K-means,train,0,0,0.3307295214506156
+K-means,train,0,0,0.40028771945917274
+K-means,train,1,1,0.6077156919458121
+K-means,train,0,0,0.2865822194243768
+K-means,train,0,0,0.2967337363883242
+K-means,train,0,0,0.43656333309257356
+K-means,train,0,0,0.31237370946605436
+K-means,train,1,1,0.6473872977135657
+K-means,train,1,1,0.7087574936859456
+K-means,train,0,0,0.41033463246657004
+K-means,train,1,1,0.5739772694722507
+K-means,train,0,0,0.3552224672578796
+K-means,train,1,1,0.6705561358383926
+K-means,train,0,0,0.47520626567814017
+K-means,train,0,0,0.36315945340792816
+K-means,train,0,0,0.38307758279479054
+K-means,train,1,1,0.6505622536964794
+K-means,train,0,0,0.34218912572165366
+K-means,train,0,0,0.3248203018353797
+K-means,train,1,1,0.5866576308400974
+K-means,train,0,0,0.3766750503711243
+K-means,train,0,0,0.30867121943170334
+K-means,train,1,1,0.6268182104490073
+K-means,train,1,1,0.6493670169111793
+K-means,train,0,0,0.41998585325885346
+K-means,train,0,0,0.35200105521936836
+K-means,train,0,0,0.38903543012527747
+K-means,train,1,1,0.7164989581964283
+K-means,train,0,0,0.2923944211304348
+K-means,train,0,0,0.3184634481799115
+K-means,train,0,0,0.4354231832333898
+K-means,train,0,0,0.3253451305574575
+K-means,train,0,0,0.34115672920666695
+K-means,train,0,0,0.3442852763037404
+K-means,train,0,0,0.3183526087524866
+K-means,train,1,1,0.6340478435886285
+K-means,train,0,0,0.3225454139052833
+K-means,train,1,1,0.7006528713667761
+K-means,train,0,0,0.45607413385642875
+K-means,train,0,0,0.3025494562802056
+K-means,train,0,0,0.49190599568255977
+K-means,train,0,0,0.3808551730562041
+K-means,train,0,0,0.3550081770385369
+K-means,train,0,0,0.32186667517749623
+K-means,train,0,0,0.32022210051866584
+K-means,train,0,0,0.2663984926925197
+K-means,train,0,0,0.3046589159366198
+K-means,train,0,0,0.2667656876578887
+K-means,train,0,0,0.31046325288171805
+K-means,train,0,0,0.2760155750531804
+K-means,train,0,0,0.31720136212666367
+K-means,train,0,0,0.33705224384371285
+K-means,train,0,0,0.35393839087011425
+K-means,train,0,0,0.35496606518231916
+K-means,train,0,0,0.2821920208734257
+K-means,train,0,0,0.4307956595184221
+K-means,train,0,0,0.4011233562285145
+K-means,train,0,0,0.40556574283935093
+K-means,train,0,0,0.33231842891905644
+K-means,train,1,1,0.680659097321827
+K-means,train,1,1,0.6189813477488271
+K-means,train,1,1,0.5176562443950599
+K-means,train,1,1,0.7283223526097196
+K-means,test,1,1,0.607375469393775
+K-means,test,1,1,0.6061176468438924
+K-means,test,1,0,0.45080086441965095
+K-means,test,1,1,0.6795678209068068
+K-means,test,0,0,0.3736125650539973
+K-means,test,1,0,0.37947641562953105
+K-means,test,1,0,0.3473742576880234
+K-means,test,1,1,0.6937992952434453
+K-means,test,1,0,0.46234186202380384
+K-means,test,0,0,0.32486984447090506
+K-means,test,0,0,0.3657058273620884
+K-means,test,1,1,0.6836160172911588
+K-means,test,1,1,0.6480619549771536
+K-means,test,0,0,0.2853680389217518
+K-means,test,1,0,0.4863698334550518
+K-means,test,0,0,0.33083511494623663
+K-means,test,0,0,0.2975184918375655
+K-means,test,0,1,0.5691865960117135
+K-means,test,0,0,0.3125380303397833
+K-means,test,0,0,0.4092309260977831
+K-means,test,0,0,0.29588884567134077
+K-means,test,1,1,0.5336599086129036
+K-means,test,1,1,0.6922060473056543
+K-means,test,1,0,0.3396525088181892
+K-means,test,0,0,0.31823684592767554
+K-means,test,0,0,0.3439380055195241
+K-means,test,0,0,0.2791709192042101
+K-means,test,0,0,0.33239353991986315
+K-means,test,0,0,0.43231350925781054
+K-means,test,0,0,0.36533738019213235
+K-means,test,0,0,0.32036497432806765
+K-means,test,0,0,0.29953785658769183
+K-means,test,1,1,0.5102221543740143
+K-means,test,1,1,0.6747292365848997
+K-means,test,1,1,0.6040451285263961
+K-means,test,0,0,0.2697794884391701
+K-means,test,1,1,0.5079080925636134
+K-means,test,0,0,0.31270055760433463
+K-means,test,0,0,0.28659411681008445
+K-means,test,1,1,0.5111039687162834
+K-means,test,1,1,0.5493211531958749
+K-means,test,1,1,0.6299022193775973
+K-means,test,1,0,0.4411855903165308
+K-means,test,0,0,0.2860475218071519
+K-means,test,1,1,0.6389769118068854
+K-means,test,0,0,0.2773794131103161
+K-means,test,0,0,0.28118061749117673
+K-means,test,0,0,0.3339686395629674
+K-means,test,0,0,0.34039403700716514
+K-means,test,1,1,0.710238320307382
+K-means,test,1,1,0.7151505955458334
+K-means,test,1,0,0.4644886380856603
+K-means,test,1,1,0.6217899239786749
+K-means,test,1,1,0.6389172399937191
+K-means,test,1,1,0.5842739196182217
+K-means,test,0,0,0.30653140787753913
+K-means,test,1,1,0.7029929573783372
+K-means,test,0,0,0.3011410705363983
+K-means,test,0,0,0.3384212271908734
+K-means,test,0,0,0.29127438949456536
+K-means,test,0,0,0.2924996134207653
+K-means,test,0,0,0.29967081129081735
+K-means,test,0,0,0.27985226193744006
+K-means,test,0,0,0.2765528026698432
+K-means,test,0,0,0.28368361226245004
+K-means,test,1,1,0.7134313497105376
+K-means,test,0,0,0.31094734142644526
+K-means,test,0,0,0.2865467071453883
+K-means,test,0,0,0.2840964690975363
+K-means,test,1,1,0.6521450201488092
+K-means,test,0,0,0.4025424334117552
+K-means,test,0,0,0.3768026503974253
+K-means,test,1,1,0.6414450934740019
+K-means,test,0,0,0.2965825436584652
+K-means,test,0,0,0.30256283981864907
+K-means,test,0,0,0.39703006266050084
+K-means,test,0,0,0.288780648269253
+K-means,test,0,0,0.4465704285648105
+K-means,test,1,1,0.6730427482370877
+K-means,test,0,0,0.30084426071647863
+K-means,test,0,0,0.3483883897534227
+K-means,test,0,0,0.42094574024906306
+K-means,test,0,0,0.27294368599649976
+K-means,test,0,0,0.26656451003751164
+K-means,test,1,1,0.5326273686873181
+K-means,test,0,0,0.3795365073838934
+K-means,test,1,1,0.6665245674741572
+K-means,test,0,0,0.3797730543258332
+K-means,test,0,0,0.38449257376269486
+K-means,test,0,0,0.2870710376028564
+K-means,test,0,0,0.3248131926769671
+K-means,test,0,0,0.34386911534962383
+K-means,test,0,0,0.30578195999189445
+K-means,test,0,0,0.31863376873058413
+K-means,test,1,1,0.7102428010568711
+K-means,test,1,0,0.42522553003023367
+K-means,test,0,0,0.3080637294830708
+K-means,test,0,0,0.36944061270958845
+K-means,test,0,0,0.4775251736930863
+K-means,test,0,0,0.4037689091303646
+K-means,test,1,0,0.4036373516204463
+K-means,test,0,0,0.2699795933084967
+K-means,test,0,0,0.38527152230649603
+K-means,test,0,0,0.4131047567569207
+K-means,test,0,0,0.3172117992296679
+K-means,test,1,0,0.4906767117785928
+K-means,test,0,0,0.3859963941725716
+K-means,test,0,0,0.3319061758845514
+K-means,test,0,0,0.2904689130352049
+K-means,test,0,0,0.3130833759523292
+K-means,test,1,1,0.6581251975232733
+K-means,test,1,1,0.7299777683828859
+K-means,test,0,0,0.28862822427956714
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,0,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,train,1,0,0.17201166180758018
+Spectral clustering,train,1,1,0.9823008849557522
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,0,0,0.1744186046511628
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,1,1,0.9821428571428571
+Spectral clustering,test,0,0,0.1744186046511628

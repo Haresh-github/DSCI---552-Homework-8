@@ -1,0 +1,9 @@
+method,split,TN,FP,FN,TP
+Supervised SVM,train,285,1,4,166
+Supervised SVM,test,70,1,7,35
+Self-training SVM,train,282,4,5,165
+Self-training SVM,test,69,2,5,37
+K-means,train,278,8,21,149
+K-means,test,70,1,11,31
+Spectral clustering,train,284,2,59,111
+Spectral clustering,test,70,1,19,23
